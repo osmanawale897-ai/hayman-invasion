@@ -1,0 +1,6 @@
+{
+  "name": "Ironline Bastion",
+  "description": "A fast-paced 2D tactical perimeter defense game with multi-weapon loadouts, mortar strikes, flanking sentries, and wave upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
